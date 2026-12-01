@@ -42,7 +42,6 @@ I'm an AI/ML Solutions Architect, passionate about building intelligent systems 
 
 * [databricks-genie-workbench](https://github.com/databricks-solutions/databricks-genie-workbench): A unified tool for creating, scoring, and optimizing Databricks Genie Spaces
 * [genie-code-plugins](https://github.com/hiydavid/genie-code-plugins/tree/main): MCPs and plugins for Databricks Genie Code
-* [databricks-agent-skills](https://github.com/hiydavid/databricks-agent-skills): A few useful Agent Skills for Databricks
 * [ai-dev-kit](https://github.com/databricks-solutions/ai-dev-kit): AI-driven developer tools for building on Databricks
 
 ## 📝 Blog Posts
